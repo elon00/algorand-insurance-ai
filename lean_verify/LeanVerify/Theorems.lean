@@ -1,0 +1,7 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms algorand_insurance_ai_paused_fail_closed
+#print axioms algorand_insurance_ai_bad_sig_fail_closed
+#print axioms algorand_insurance_ai_replay_rejected
+#print axioms algorand_insurance_ai_exec_preserves_quota
+end LeanVerify
